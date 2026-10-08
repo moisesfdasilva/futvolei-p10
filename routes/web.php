@@ -4,7 +4,20 @@ use App\Http\Controllers\ProfileController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
-    return view('welcome');
+    $pages = [
+        ["name" => "Página Inicial", "url" => "/"],
+        ["name" => "Aulas", "url" => "/practice"],
+        ["name" => "Torneios", "url" => "/champ"],
+        ["name" => "Aluguel", "url" => "/rent"],
+        ["name" => "Suporte Técnico", "url" => "/support"],
+        ["name" => "Iniciar Sessão", "url" => "/login"],
+        ["name" => "Cadastrar", "url" => "/register"],
+        ["name" => "Contato", "url" => "/contact"]
+    ];
+
+    return view('index', [
+        'pages' => $pages
+    ]);
 });
 
 Route::get('/std', function () {
