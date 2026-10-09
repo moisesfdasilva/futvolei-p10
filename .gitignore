@@ -67,6 +67,10 @@ resources/views/profile
 resources/views/dashboard.blade.php
 resources/views/welcome.blade.php
 
+app/Http
+app/Providers
+app/View
+
 .editorconfig
 .env.example
 .npmrc
@@ -83,7 +87,6 @@ public
 tailwind.config.js
 vendor
 CLAUDE.md
-app
 bootstrap
 composer.json
 config
