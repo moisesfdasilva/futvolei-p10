@@ -50,7 +50,7 @@
                     <button
                         onclick="document.getElementById('mobile-menu').classList.add('hidden')"
                         class="border border-black border-solid p-2 w-4/5 text-base shadow-lg 
-                            hover:bg-blue-950 uppercase"
+                            hover:bg-blue-950 hover:text-white uppercase"
                     >
                         <span class="font-bold text-xl">X</span> Fechar menu
                     </button>
