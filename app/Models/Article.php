@@ -10,8 +10,7 @@ class Article extends Model {
         'title',
         'subtitle',
         'url_img',
-        // 'published_by',
-        'user_id',
+        'user_cpf',
         'source'
     ];
 

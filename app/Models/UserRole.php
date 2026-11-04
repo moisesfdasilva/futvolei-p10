@@ -6,7 +6,7 @@ use Illuminate\Database\Eloquent\Model;
 
 class UserRole extends Model {
     protected $table = 'user_roles';
-    protected $fillable = ['name'];
+    protected $fillable = ['name', 'description', 'user_cpf'];
 
     public function users() {
         return $this->hasMany[User::class];

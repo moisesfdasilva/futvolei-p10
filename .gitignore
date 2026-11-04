@@ -80,7 +80,6 @@ AGENTS.md
 artisan
 compose.yaml
 composer.lock
-database
 package-lock.json
 phpunit.xml
 public
