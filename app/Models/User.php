@@ -10,7 +10,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Foundation\Auth\User as Authenticatable;
 use Illuminate\Notifications\Notifiable;
 
-#[Fillable(['cpf', 'name', 'lastname', 'email', 'password'])]
+#[Fillable(['cpf', 'name', 'lastname', 'email', 'password', 'user_role_id'])]
 #[Hidden(['password', 'remember_token'])]
 class User extends Authenticatable
 {
@@ -35,6 +35,6 @@ class User extends Authenticatable
     }
 
     public function articles() {
-        return $this->hasMany[Article::class];
+        return $this->hasMany(Article::class);
     }
 }

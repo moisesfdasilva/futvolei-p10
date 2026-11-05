@@ -34,8 +34,7 @@ return new class extends Migration
             $table->foreign('user_cpf')
                 ->references('cpf')
                 ->on('users')
-                ->nullable()
-                ->cascadeOnUpdate();
+                ->nullable();
             $table->string('ip_address', 45)->nullable();
             $table->text('user_agent')->nullable();
             $table->longText('payload');

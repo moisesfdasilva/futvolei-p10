@@ -12,15 +12,9 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('user_roles', function (Blueprint $table) {
-            $table->id();
+            $table->integer('id')->primary();
             $table->string('name');
             $table->tinyText('description');
-            $table->string('user_cpf');
-            $table->foreign('user_cpf')
-                ->references('cpf')
-                ->on('users')
-                ->nullable()
-                ->cascadeOnUpdate();
             $table->timestamps();
         });
     }
