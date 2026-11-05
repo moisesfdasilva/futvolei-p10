@@ -14,7 +14,9 @@ class DatabaseSeeder extends Seeder
         $this->call([
             PageSeeder::class,
             UserRoleSeeder::class,
-            UserSeeder::class
+            UserSeeder::class,
+            ArticleSeeder::class,
+            ParagraphSeeder::class
         ]);
     }
 }

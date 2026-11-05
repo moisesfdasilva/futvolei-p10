@@ -67,6 +67,13 @@ resources/views/profile
 resources/views/dashboard.blade.php
 resources/views/welcome.blade.php
 
+public/build
+public/images
+public/.htaccess
+public/favicon.ico
+public/index.php
+public/robots.txt
+
 app/Http
 app/Providers
 app/View
@@ -82,7 +89,6 @@ compose.yaml
 composer.lock
 package-lock.json
 phpunit.xml
-public
 tailwind.config.js
 vendor
 CLAUDE.md
