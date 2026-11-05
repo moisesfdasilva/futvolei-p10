@@ -12,7 +12,8 @@ return new class extends Migration
     public function up(): void
     {
         Schema::create('users', function (Blueprint $table) {
-            $table->string('cpf')->primary();
+            $table->id();
+            $table->string('cpf');
             $table->string('name');
             $table->string('lastname');
             $table->string('email')->unique();
@@ -30,11 +31,9 @@ return new class extends Migration
 
         Schema::create('sessions', function (Blueprint $table) {
             $table->string('id')->primary();
-            $table->string('user_cpf');
-            $table->foreign('user_cpf')
-                ->references('cpf')
-                ->on('users')
-                ->nullable();
+            $table->foreignId('user_id')
+                ->nullable()
+                ->index();
             $table->string('ip_address', 45)->nullable();
             $table->text('user_agent')->nullable();
             $table->longText('payload');

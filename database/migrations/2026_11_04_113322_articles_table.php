@@ -16,12 +16,8 @@ return new class extends Migration
             $table->string('title');
             $table->string('subtitle');
             $table->string('url_img');
-            $table->string('user_cpf');
-            $table->foreign('user_cpf')
-                ->references('cpf')
-                ->on('users')
-                ->nullable()
-                ->cascadeOnUpdate();
+            $table->foreignId('user_id')
+                ->constrained('users');
             $table->string('source');
             $table->timestamps();
         });
