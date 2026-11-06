@@ -19,4 +19,16 @@ class ArticleController extends Controller
             'pages' => $pages
         ]);
     }
+
+    public function details($id) {
+        $article = Article::find($id);
+        // $article = Article::find($id)::with(['paragraphs']);
+        $pages = Page::all();
+
+        return view('details', [
+            'article' => $article,
+            'pages' => $pages
+        ]);
+    }
+
 }

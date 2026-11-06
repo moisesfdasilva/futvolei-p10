@@ -5,15 +5,16 @@ use Illuminate\Support\Facades\Route;
 
 Route::controller(ArticleController::class)->group(function() {
     Route::get('/', 'index');
+    Route::get('/details/{id}', 'details');
 });
 
-Route::get('/std', function () {
-    return view('stdMain');
-});
+// Route::get('/std', function () {
+//     return view('stdMain');
+// });
 
-Route::get('/std2', function () {
-    return view('stdDetails');
-});
+// Route::get('/std2', function () {
+//     return view('stdDetails');
+// });
 
 Route::get('/stdnot', function () {
     return view('stdNotFound');

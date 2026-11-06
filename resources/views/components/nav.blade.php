@@ -12,7 +12,7 @@
                 <div class="hidden md:ml-6 md:block">
                     <div class="mt-2 flex items-center space-x-4">
                         @foreach ($pages as $p)
-                            <x-nav-link href="$p['url']" :active="request()->is($p['url'])">
+                            <x-nav-link href="{{ $p['url'] }}" :active="request()->is($p['url'])">
                                 {{ $p['name'] }}
                             </x-nav-link>
                         @endforeach
