@@ -74,7 +74,10 @@ public/favicon.ico
 public/index.php
 public/robots.txt
 
-app/Http
+app/Http/Controllers/Auth
+app/Http/Controllers/Controller.php
+app/Http/Controllers/ProfileController.php
+app/Http/Requests
 app/Providers
 app/View
 

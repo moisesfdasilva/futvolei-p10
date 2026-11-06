@@ -19,6 +19,6 @@ class Article extends Model {
     }
 
     public function paragraphs() {
-        return $this->hasMany[Paragraph::class];
+        return $this->hasMany(Paragraph::class);
     }
 }

@@ -7,7 +7,7 @@
         <div class="relative flex h-16 items-center justify-between">
             <div class="flex flex-1 w-auto h-auto items-center justify-center md:justify-start">
                 <div class="flex shrink-0 items-center">
-                    <img src="/images/logo.png" alt="Your Company" class="h-10 w-auto" />
+                    <img src="/images/logo.png" alt="Futvôlei-p10" class="h-10 w-auto" />
                 </div>
                 <div class="hidden md:ml-6 md:block">
                     <div class="mt-2 flex items-center space-x-4">
