@@ -2,8 +2,6 @@
     <div class="min-h-dvh flex flex-col bg-center bg-cover bg-[url(/images/bgweb2.png)]">
         <x-nav :pages="$pages"></x-nav>
 
-        <!-- 'title','subtitle','url_img','user_cpf','source' -->
-    
         <main class="flex-grow flex flex-col p-2 content-start w-full md:w-4/5 min-[1500px]:w-[1200px] mx-auto bg-[#FFFFFF]">
             <h1 class="ml-6 pt-2 pb-1 text-2xl md:ml-12 md:pt-4 md:pb-2 md:text-4xl">
                 {{ $article['title'] }}

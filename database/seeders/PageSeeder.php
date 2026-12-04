@@ -15,7 +15,7 @@ class PageSeeder extends Seeder
         $pages = [
             [
                 'name' => 'Página Inicial',
-                'url' => '/'],
+                'url' => '/home'],
             [
                 'name' => 'Aulas', 
                 'url' => '/practice'

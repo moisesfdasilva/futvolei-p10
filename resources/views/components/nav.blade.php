@@ -12,7 +12,7 @@
                 <div class="hidden md:ml-6 md:block">
                     <div class="mt-2 flex items-center space-x-4">
                         @foreach ($pages as $p)
-                            <x-nav-link href="{{ $p['url'] }}" :active="request()->is($p['url'])">
+                            <x-nav-link href="{{ $p['url'] }}" :active="request()->is(ltrim($p['url'], '/'))">
                                 {{ $p['name'] }}
                             </x-nav-link>
                         @endforeach
@@ -29,7 +29,7 @@
                     border border-gray-200 shadow-lg rounded-md mt-1 z-40"
                 >
                     @foreach ($pages as $p)
-                        <x-nav-link-menu href="$p['url']" :active="request()->is($p['url'])">
+                        <x-nav-link-menu href="{{ $p['url'] }}" :active="request()->is($p['url'])">
                             {{ $p['name'] }}
                         </x-nav-link-menu>
                     @endforeach
@@ -56,7 +56,7 @@
                     </button>
                     <nav class="flex flex-col w-4/5 space-y-4 text-center text-base uppercase">
                         @foreach ($pages as $p)
-                            <x-nav-link-mobile href="$p['url']" :active="request()->is($p['url'])">
+                            <x-nav-link-mobile href="{{ $p['url'] }}" :active="request()->is($p['url'])">
                                 {{ $p['name'] }}
                             </x-nav-link-mobile>
                         @endforeach
