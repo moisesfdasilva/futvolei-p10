@@ -37,4 +37,20 @@ class User extends Authenticatable
     public function articles() {
         return $this->hasMany(Article::class);
     }
+
+    public function coach() {
+        return $this->belongsTo(Coach::class);
+    }
+
+    public function assistant() {
+        return $this->belongsTo(Assistant::class);
+    }
+
+    public function athlete() {
+        return $this->belongsTo(Athlete::class);
+    }
+
+    public function customer() {
+        return $this->belongsTo(Customer::class);
+    }
 }
